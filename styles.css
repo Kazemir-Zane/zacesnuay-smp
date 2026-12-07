@@ -370,8 +370,8 @@ kbd {
 .hero-content {
   position: relative;
   z-index: 2;
-  margin: auto 0;
-  padding: 24px 0;
+  margin: auto;
+  padding: 24px;
   animation: heroRise 360ms var(--ease) both;
 }
 
