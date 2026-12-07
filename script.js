@@ -11,7 +11,7 @@
     toast.textContent = message;
     toast.classList.add('show');
     clearTimeout(toastTimer);
-    toastTimer = setTimeout(() => toast.classList.remove('show'), 2400);
+    toastTimer = setTimeout(() => toast.classList.remove('show'), 2200);
   }
 
   async function copyText(text, label) {
@@ -30,23 +30,20 @@
     showToast(label || `Disalin: ${text}`);
   }
 
-  // Copy IP buttons
   document.querySelectorAll('.copy-ip-trigger').forEach((btn) => {
     btn.addEventListener('click', () => {
-      copyText(SERVER_IP, `IP Server disalin: ${SERVER_IP}`);
+      copyText(SERVER_IP, `IP server disalin: ${SERVER_IP}`);
     });
   });
 
-  // Click-to-copy command badges
   document.querySelectorAll('.cmd-copy').forEach((el) => {
     el.addEventListener('click', (e) => {
       e.preventDefault();
       const value = el.getAttribute('data-copy') || el.textContent.trim();
-      copyText(value, `Command disalin: ${value.trim()}`);
+      copyText(value, `Disalin: ${value.trim()}`);
     });
   });
 
-  // Mobile drawer
   if (navToggle && mobileDrawer) {
     navToggle.addEventListener('click', () => {
       mobileDrawer.classList.toggle('open');
@@ -56,7 +53,6 @@
     });
   }
 
-  // Guide Tabs
   const tabBtns = document.querySelectorAll('.tab-btn');
   const tabPanels = document.querySelectorAll('.tab-panel');
 
@@ -75,7 +71,6 @@
     btn.addEventListener('click', () => activateTab(btn.dataset.tab));
   });
 
-  // Portrait cards & Hero strip links jump to #panduan and switch tab
   document.querySelectorAll('[data-jump-tab]').forEach((el) => {
     const go = () => {
       const targetTab = el.getAttribute('data-jump-tab');
@@ -95,7 +90,6 @@
     });
   });
 
-  // Command Search & Category Filter
   const cmdSearch = document.getElementById('cmdSearch');
   const filterBtns = document.querySelectorAll('.filter-btn');
   const cmdRows = document.querySelectorAll('#cmdTable tbody tr');
@@ -133,7 +127,6 @@
     });
   });
 
-  // Navbar backdrop + Scrollspy for nav & 01-05 rail
   const observed = document.querySelectorAll('[data-observe]');
   const navLinks = document.querySelectorAll('.nav-links .nav-link[data-section]');
   const railItems = document.querySelectorAll('.rail-item[data-rail]');

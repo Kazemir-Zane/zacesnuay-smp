@@ -3,52 +3,54 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Zacesnuay SMP &mdash; Survival RPG &amp; Player Guide</title>
-  <meta name="description" content="Website resmi dan buku panduan interaktif Zacesnuay SMP (Paper 26.3, Java & Bedrock Crossplay). Cek fitur RPG, Vane, dunia Terralith, dan semua command." />
+  <title>Zacesnuay SMP — Panduan Pemain Survival RPG</title>
+  <meta name="description" content="Portal resmi dan panduan pemain interaktif untuk server Minecraft Survival RPG Zacesnuay SMP di Paper 26.3 (Java dan Bedrock)." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
-  <!-- ==================== NAVBAR ==================== -->
+  <!-- ==================== NAVIGATION ==================== -->
   <header class="navbar" id="navbar">
     <div class="nav-inner">
       <a href="#beranda" class="brand">
-        <span class="brand-dot" aria-hidden="true"></span>
-        <span>ZACESNUAY</span>
+        <svg class="brand-mark" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M2 14V4l6-2 6 2v10h-3V6.5L8 5.2 5 6.5V14H2z" fill="currentColor" />
+        </svg>
+        <span>Zacesnuay</span>
       </a>
 
       <nav class="nav-links" aria-label="Navigasi utama">
-        <a href="#beranda" class="nav-link active" data-section="beranda">BERANDA</a>
-        <a href="#fitur" class="nav-link" data-section="fitur">FITUR</a>
-        <a href="#panduan" class="nav-link" data-section="panduan">PANDUAN</a>
-        <a href="#commands" class="nav-link" data-section="commands">COMMANDS</a>
-        <a href="#voicechat" class="nav-link" data-section="voicechat">VOICE CHAT</a>
+        <a href="#beranda" class="nav-link active" data-section="beranda">Beranda</a>
+        <a href="#fitur" class="nav-link" data-section="fitur">Fitur</a>
+        <a href="#panduan" class="nav-link" data-section="panduan">Panduan</a>
+        <a href="#commands" class="nav-link" data-section="commands">Commands</a>
+        <a href="#voicechat" class="nav-link" data-section="voicechat">Voice chat</a>
       </nav>
 
       <div class="nav-actions">
-        <button type="button" class="nav-ip-btn copy-ip-trigger" title="Salin IP Server">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+        <button type="button" class="nav-ip-btn copy-ip-trigger" aria-label="Salin alamat IP server">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
           <span>java-3.mcserver.my.id:55049</span>
         </button>
         <button type="button" class="nav-toggle" id="navToggle" aria-label="Buka menu navigasi">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
         </button>
       </div>
     </div>
   </header>
 
   <div class="mobile-drawer" id="mobileDrawer">
-    <a href="#beranda" class="nav-link">BERANDA</a>
-    <a href="#fitur" class="nav-link">FITUR</a>
-    <a href="#panduan" class="nav-link">PANDUAN</a>
-    <a href="#commands" class="nav-link">COMMANDS</a>
-    <a href="#voicechat" class="nav-link">VOICE CHAT</a>
-    <button type="button" class="btn-primary copy-ip-trigger" style="justify-content:center;">
-      <span>Salin IP</span>
-      <span class="ip-mono">java-3.mcserver.my.id:55049</span>
+    <a href="#beranda" class="nav-link">Beranda</a>
+    <a href="#fitur" class="nav-link">Fitur</a>
+    <a href="#panduan" class="nav-link">Panduan</a>
+    <a href="#commands" class="nav-link">Commands</a>
+    <a href="#voicechat" class="nav-link">Voice chat</a>
+    <button type="button" class="btn-primary copy-ip-trigger">
+      <span>Salin IP server</span>
+      <span class="ip-text">java-3.mcserver.my.id:55049</span>
     </button>
   </div>
 
@@ -61,64 +63,64 @@
     <a href="#voicechat" class="rail-item" data-rail="voicechat"><span>05</span><span class="rail-tick"></span></a>
   </aside>
 
-  <!-- ==================== ACT 1: HERO ==================== -->
+  <!-- ==================== ACT 1: SCENE HERO ==================== -->
   <section class="hero" id="beranda" data-observe="beranda">
     <div class="hero-bg" aria-hidden="true"></div>
     <div class="hero-vignette" aria-hidden="true"></div>
 
     <div class="container hero-content">
-      <div class="hero-eyebrow">
-        <span>Paper 26.3</span>
-        <span>&bull;</span>
-        <span>Survival RPG</span>
-        <span>&bull;</span>
-        <span>Java &amp; Bedrock Crossplay</span>
-      </div>
+      <div class="hero-meta">Paper 26.3 &middot; Java dan Bedrock crossplay</div>
 
       <h1 class="hero-title">
-        <span>ZACESNUAY</span>
+        <span>Zacesnuay</span>
         <span>SMP</span>
       </h1>
 
-      <p class="hero-desc">
-        Server Survival RPG bernuansa petualangan dengan 4 generasi dunia baru tanpa mod, sistem skill RPG,
-        enchantment &amp; portal Vane, racik minuman BreweryX, hingga proteksi anti-grief lengkap.
+      <p class="hero-sub">
+        Server Minecraft Survival RPG dengan empat generasi dunia baru tanpa mod, sistem skill dan memancing, racikan BreweryX, serta ekstensi item dan portal Vane.
       </p>
 
-      <div class="hero-cta-row">
+      <div class="hero-actions">
         <button type="button" class="btn-primary copy-ip-trigger">
-          <span>Copy Server IP</span>
-          <span class="ip-mono">java-3.mcserver.my.id:55049</span>
+          <span>Salin IP server</span>
+          <span class="ip-text">java-3.mcserver.my.id:55049</span>
         </button>
-        <a href="#panduan" class="btn-ghost">Baca Panduan Pemain &rarr;</a>
-        <a href="assets/Zacesnuay_SMP_Player_Guide.pdf" download class="btn-ghost">Unduh PDF Guide</a>
+        <a href="#panduan" class="btn-secondary">Baca panduan pemain</a>
       </div>
 
-      <div class="rp-notice" role="note">
-        <strong>&#9888; Penting:</strong>
-        <span>Saat pertama kali join, wajib klik <b>Accept / Yes</b> pada prompt <b>Server Resource Pack (Vane)</b> agar seluruh tekstur item custom, buku enchantment, dan ikon tampil sempurna.</span>
-      </div>
+      <p class="hero-pack-note">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+        <span>Saat masuk pertama kali, pilih Accept pada prompt Server Resource Pack (Vane) agar tekstur item custom dan buku enchantment tampil normal.</span>
+      </p>
     </div>
 
     <div class="container hero-strip-wrap">
       <div class="hero-strip">
         <div class="strip-col">
-          <svg class="strip-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
-          <h3>Java &amp; Bedrock Crossplay</h3>
-          <p>Main bareng dari PC maupun HP di IP &amp; port <code>55049</code>. Support akun offline/cracked dengan AuthMe &amp; gratis ganti skin <code>/skin</code>.</p>
-          <a href="#panduan" class="strip-link" data-jump-tab="bedrock">Lihat Panduan &rarr;</a>
+          <div class="strip-head">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8"/><path d="M12 16v4"/></svg>
+            <h3>Java dan Bedrock</h3>
+          </div>
+          <p>Bermain bersama di alamat <code>java-3.mcserver.my.id:55049</code> dengan login AuthMe dan fitur ganti skin gratis <code>/skin</code>.</p>
+          <a href="#panduan" class="text-link" data-jump-tab="bedrock">Lihat panduan &rarr;</a>
         </div>
+
         <div class="strip-col">
-          <svg class="strip-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg>
-          <h3>4 Dunia Baru Tanpa Mod</h3>
-          <p>Bioma dan struktur ekstrem dari Terralith, Incendium, Nullscape, dan Structory langsung bisa dijelajahi tanpa install modpack.</p>
-          <a href="#panduan" class="strip-link" data-jump-tab="rpg">Lihat Detail &rarr;</a>
+          <div class="strip-head">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 3l4 8 5-5 5 15H2L8 3z"/></svg>
+            <h3>Empat dunia baru</h3>
+          </div>
+          <p>Bioma dan struktur dari Terralith, Incendium, Nullscape, dan Structory aktif langsung di server tanpa perlu memasang mod.</p>
+          <a href="#panduan" class="text-link" data-jump-tab="rpg">Lihat detail &rarr;</a>
         </div>
+
         <div class="strip-col">
-          <svg class="strip-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-          <h3>Vane &amp; Survival RPG</h3>
-          <p>Leveling AuraSkills, mancing 86 ikan langka, racik minuman BreweryX, hingga portal &amp; enchantment Vane v1.23.0.</p>
-          <a href="#panduan" class="strip-link" data-jump-tab="vane">Lihat Fitur &rarr;</a>
+          <div class="strip-head">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 3l2.4 5.2 5.6.8-4 4 .9 5.6-4.9-2.6-4.9 2.6.9-5.6-4-4 5.6-.8L12 3z"/></svg>
+            <h3>Vane dan RPG</h3>
+          </div>
+          <p>Leveling 11 skill AuraSkills, 86 ikan EvenMoreFish, racikan BreweryX, serta enchantment, item, dan portal dari Vane v1.23.0.</p>
+          <a href="#panduan" class="text-link" data-jump-tab="vane">Lihat fitur &rarr;</a>
         </div>
       </div>
       <div class="hero-progress-line" aria-hidden="true"></div>
@@ -128,46 +130,46 @@
   <!-- ==================== ACT 2: 4 PORTRAIT CARDS ==================== -->
   <section class="section" id="fitur" data-observe="fitur">
     <div class="container">
-      <div class="section-head-center">
-        <span class="eyebrow">Jelajahi Pengalaman Zacesnuay SMP</span>
-        <h2 class="section-title">Fitur Unggulan</h2>
-        <p class="section-sub">Klik salah satu kartu di bawah untuk langsung membuka panduan lengkap cara pemakaiannya.</p>
+      <div class="section-head">
+        <span class="section-meta">Eksplorasi dan sistem</span>
+        <h2 class="section-title">Fitur unggulan</h2>
+        <p class="section-sub">Pilih salah satu kartu di bawah untuk langsung membuka panduan lengkap cara penggunaannya.</p>
       </div>
 
       <div class="cards-4">
         <article class="tour-card" data-jump-tab="rpg" tabindex="0">
-          <img src="assets/card-world.jpg" alt="Dunia baru Terralith, Incendium, Nullscape, dan Structory" loading="lazy" />
+          <img src="assets/card-world.jpg" alt="Lembah pegunungan Terralith di senja berkabut dengan air terjun" loading="lazy" />
           <div class="tour-card-body">
-            <span class="tour-num">Dunia 01</span>
-            <h3>Dunia Baru</h3>
-            <p>Terralith, Incendium, Nullscape &amp; Structory tanpa perlu mod</p>
+            <span class="tour-index">01</span>
+            <h3>Dunia baru</h3>
+            <p>Terralith, Incendium, Nullscape, dan Structory tanpa mod</p>
           </div>
         </article>
 
         <article class="tour-card" data-jump-tab="rpg" tabindex="0">
-          <img src="assets/card-rpg.jpg" alt="Aktivitas RPG AuraSkills, EvenMoreFish, dan BreweryX" loading="lazy" />
+          <img src="assets/card-rpg.jpg" alt="Kedai tepi danau dan dermaga pancing saat senja dengan lentera" loading="lazy" />
           <div class="tour-card-body">
-            <span class="tour-num">Aktivitas 02</span>
-            <h3>RPG &amp; Racik</h3>
-            <p>11 Skill AuraSkills, 86 ikan EvenMoreFish &amp; bir BreweryX</p>
+            <span class="tour-index">02</span>
+            <h3>RPG dan racik</h3>
+            <p>11 skill AuraSkills, 86 ikan EvenMoreFish, dan BreweryX</p>
           </div>
         </article>
 
         <article class="tour-card" data-jump-tab="vane" tabindex="0">
-          <img src="assets/card-vane.jpg" alt="Modul Vane Enchantments, Trifles, Portals, dan Bedtime" loading="lazy" />
+          <img src="assets/card-vane.jpg" alt="Bingkai portal obsidian kuno dengan ukiran rune di kuil batu" loading="lazy" />
           <div class="tour-card-body">
-            <span class="tour-num">Ekstensi 03</span>
+            <span class="tour-index">03</span>
             <h3>Dunia Vane</h3>
-            <p>Ancient Tome, item Trifles, Portal teleport &amp; 50% Bedtime</p>
+            <p>Ancient Tome, item Trifles, portal teleport, dan 50% tidur</p>
           </div>
         </article>
 
         <article class="tour-card" data-jump-tab="qol" tabindex="0">
-          <img src="assets/card-qol.jpg" alt="Fitur QoL TreeFeller, VeinMiner, GSit, dan Armored Elytra" loading="lazy" />
+          <img src="assets/card-qol.jpg" alt="Penjelajah berbaju zirah di hutan senja dekat api unggun dan anvil" loading="lazy" />
           <div class="tour-card-body">
-            <span class="tour-num">Survival 04</span>
-            <h3>QoL &amp; Elytra</h3>
-            <p>GSit, Shift+Kapak/Pickaxe, &amp; Chestplate + Elytra di Anvil</p>
+            <span class="tour-index">04</span>
+            <h3>QoL dan Elytra</h3>
+            <p>GSit, Shift dengan kapak atau pickaxe, dan Chestplate Elytra</p>
           </div>
         </article>
       </div>
@@ -177,230 +179,224 @@
   <!-- ==================== ACT 3: INTERACTIVE PLAYER GUIDE ==================== -->
   <section class="section guide-section" id="panduan" data-observe="panduan">
     <div class="container">
-      <div class="section-head-center">
-        <span class="eyebrow">100% Sesuai Konfigurasi Aktif Server</span>
-        <h2 class="section-title">Panduan Pemain</h2>
-        <p class="section-sub">Semua cara pakai fitur, aturan aktivasi, dan detail teknis di bawah sudah disesuaikan langsung dengan pengaturan server Paper 26.3.</p>
+      <div class="section-head">
+        <span class="section-meta">Referensi konfigurasi aktif Paper 26.3</span>
+        <h2 class="section-title">Panduan pemain</h2>
+        <p class="section-sub">Setiap cara pakai, batas aturan, dan tombol aktivasi disusun sesuai konfigurasi yang berjalan di server.</p>
       </div>
 
       <div class="guide-tabs" role="tablist" aria-label="Kategori panduan pemain">
-        <button type="button" class="tab-btn active" role="tab" data-tab="dasar" aria-selected="true">Dasar &amp; Proteksi</button>
-        <button type="button" class="tab-btn" role="tab" data-tab="qol" aria-selected="false">Santai &amp; QoL</button>
-        <button type="button" class="tab-btn" role="tab" data-tab="rpg" aria-selected="false">Dunia Baru &amp; RPG</button>
+        <button type="button" class="tab-btn active" role="tab" data-tab="dasar" aria-selected="true">Dasar dan proteksi</button>
+        <button type="button" class="tab-btn" role="tab" data-tab="qol" aria-selected="false">Santai dan QoL</button>
+        <button type="button" class="tab-btn" role="tab" data-tab="rpg" aria-selected="false">Dunia baru dan RPG</button>
         <button type="button" class="tab-btn" role="tab" data-tab="vane" aria-selected="false">Dunia Vane</button>
-        <button type="button" class="tab-btn" role="tab" data-tab="bedrock" aria-selected="false">Bedrock Crossplay</button>
+        <button type="button" class="tab-btn" role="tab" data-tab="bedrock" aria-selected="false">Bedrock crossplay</button>
       </div>
 
-      <!-- TAB 1: DASAR & PROTEKSI -->
+      <!-- TAB 1: DASAR DAN PROTEKSI -->
       <div class="tab-panel active" id="tab-dasar" role="tabpanel">
         <div class="guide-grid">
           <div class="guide-card">
             <div class="guide-card-head">
-              <h3>Keamanan Akun &amp; Ganti Skin</h3>
-              <span class="badge-pill">AuthMe &amp; SkinsRestorer</span>
+              <h3>Keamanan akun dan skin</h3>
+              <span class="meta-note">AuthMe &middot; SkinsRestorer</span>
             </div>
             <ul class="guide-list">
-              <li><strong>Pemain baru:</strong> Ketik <code class="cmd-copy" data-copy="/register ">/register &lt;sandi&gt; &lt;sandi&gt;</code> (minimal 5 huruf, batas waktu 60 detik).</li>
-              <li><strong>Login ulang:</strong> Ketik <code class="cmd-copy" data-copy="/login ">/login &lt;sandi&gt;</code>. Maksimal 3 akun terdaftar per IP.</li>
-              <li><strong>Ubah sandi:</strong> <code class="cmd-copy" data-copy="/changepassword ">/changepassword &lt;lama&gt; &lt;baru&gt;</code>. Inventaris Anda otomatis terlindungi sebelum login selesai.</li>
-              <li><strong>Ganti skin gratis:</strong> <code class="cmd-copy" data-copy="/skin ">/skin &lt;nama_skin&gt;</code> atau <code class="cmd-copy" data-copy="/skin clear">/skin clear</code> untuk reset.</li>
+              <li><strong>Pemain baru:</strong> ketik <button type="button" class="cmd-copy" data-copy="/register ">/register &lt;sandi&gt; &lt;sandi&gt;</button> minimal 5 karakter dalam batas waktu 60 detik.</li>
+              <li><strong>Login ulang:</strong> ketik <button type="button" class="cmd-copy" data-copy="/login ">/login &lt;sandi&gt;</button>. Maksimal 3 akun terdaftar per IP.</li>
+              <li><strong>Ubah sandi:</strong> <button type="button" class="cmd-copy" data-copy="/changepassword ">/changepassword &lt;lama&gt; &lt;baru&gt;</button>. Inventaris terlindungi sebelum login selesai.</li>
+              <li><strong>Ganti skin gratis:</strong> <button type="button" class="cmd-copy" data-copy="/skin ">/skin &lt;nama&gt;</button> atau <button type="button" class="cmd-copy" data-copy="/skin clear">/skin clear</button> untuk kembali ke skin awal.</li>
             </ul>
           </div>
 
           <div class="guide-card">
             <div class="guide-card-head">
-              <h3>Navigasi &amp; Teleportasi</h3>
-              <span class="badge-pill">EssentialsX</span>
+              <h3>Navigasi dan teleport</h3>
+              <span class="meta-note">EssentialsX</span>
             </div>
             <ul class="guide-list">
-              <li><strong>Simpan rumah:</strong> <code class="cmd-copy" data-copy="/sethome home">/sethome &lt;nama&gt;</code> (jatah default <strong>3 home</strong>).</li>
-              <li><strong>Pulang &amp; hapus:</strong> <code class="cmd-copy" data-copy="/home ">/home &lt;nama&gt;</code> &bull; <code class="cmd-copy" data-copy="/delhome ">/delhome &lt;nama&gt;</code></li>
-              <li><strong>Teleport teman:</strong> <code class="cmd-copy" data-copy="/tpa ">/tpa &lt;nama&gt;</code> (ke dia) atau <code class="cmd-copy" data-copy="/tpahere ">/tpahere &lt;nama&gt;</code> (ajak ke Anda).</li>
-              <li><strong>Terima / Tolak:</strong> <code class="cmd-copy" data-copy="/tpaccept">/tpaccept</code> &bull; <code class="cmd-copy" data-copy="/tpdeny">/tpdeny</code> &bull; ke spawn: <code class="cmd-copy" data-copy="/spawn">/spawn</code>.</li>
-              <li><strong>Chat pribadi:</strong> <code class="cmd-copy" data-copy="/msg ">/msg &lt;nama&gt; &lt;pesan&gt;</code> &bull; balas cepat: <code class="cmd-copy" data-copy="/r ">/r &lt;pesan&gt;</code></li>
+              <li><strong>Simpan rumah:</strong> <button type="button" class="cmd-copy" data-copy="/sethome home">/sethome &lt;nama&gt;</button> dengan jatah awal <strong>3 home</strong>.</li>
+              <li><strong>Pulang dan hapus:</strong> <button type="button" class="cmd-copy" data-copy="/home home">/home &lt;nama&gt;</button> atau <button type="button" class="cmd-copy" data-copy="/delhome ">/delhome &lt;nama&gt;</button></li>
+              <li><strong>Teleport teman:</strong> <button type="button" class="cmd-copy" data-copy="/tpa ">/tpa &lt;nama&gt;</button> atau <button type="button" class="cmd-copy" data-copy="/tpahere ">/tpahere &lt;nama&gt;</button></li>
+              <li><strong>Respon dan spawn:</strong> <button type="button" class="cmd-copy" data-copy="/tpaccept">/tpaccept</button>, <button type="button" class="cmd-copy" data-copy="/tpdeny">/tpdeny</button>, dan <button type="button" class="cmd-copy" data-copy="/spawn">/spawn</button></li>
+              <li><strong>Pesan pribadi:</strong> <button type="button" class="cmd-copy" data-copy="/msg ">/msg &lt;nama&gt; &lt;pesan&gt;</button> dan balas cepat lewat <button type="button" class="cmd-copy" data-copy="/r ">/r &lt;pesan&gt;</button></li>
             </ul>
           </div>
 
           <div class="guide-card">
             <div class="guide-card-head">
-              <h3>Claim Tanah Anti-Grief</h3>
-              <span class="badge-pill ok">GriefPrevention</span>
+              <h3>Claim wilayah anti-grief</h3>
+              <span class="meta-note">GriefPrevention</span>
             </div>
             <ul class="guide-list">
-              <li><strong>Auto-Claim Gratis:</strong> Taruh <strong>Chest pertama</strong> di tanah kosong &rarr; otomatis ter-claim ukuran <strong>9&times;9 blok</strong>.</li>
-              <li><strong>Claim Manual:</strong> Pegang <strong>Golden Shovel (Sekop Emas)</strong>, klik kanan 2 sudut diagonal (minimal <strong>5&times;5 / 100 blok</strong>). Jatah blok bertambah otomatis seiring waktu bermain.</li>
-              <li><strong>Cek Pemilik Tanah:</strong> Klik kanan blok memakai <strong>Stick (Tongkat Kayu)</strong>.</li>
-              <li><strong>Berbagi / Hapus Claim:</strong> <code class="cmd-copy" data-copy="/trust ">/trust &lt;nama&gt;</code> &bull; <code class="cmd-copy" data-copy="/untrust ">/untrust &lt;nama&gt;</code> &bull; <code class="cmd-copy" data-copy="/abandonclaim">/abandonclaim</code></li>
+              <li><strong>Auto-claim pertama:</strong> letakkan <strong>Chest pertama</strong> di tanah kosong untuk membuat area aman otomatis berukuran <strong>9&times;9 blok</strong>.</li>
+              <li><strong>Claim manual:</strong> pegang <strong>Golden Shovel</strong>, klik kanan dua sudut diagonal dengan ukuran minimal <strong>5&times;5 (100 blok)</strong>.</li>
+              <li><strong>Periksa batas tanah:</strong> klik kanan blok memakai <strong>Stick</strong> untuk melihat pemilik dan garis batas claim.</li>
+              <li><strong>Berbagi atau hapus:</strong> <button type="button" class="cmd-copy" data-copy="/trust ">/trust &lt;nama&gt;</button>, <button type="button" class="cmd-copy" data-copy="/untrust ">/untrust &lt;nama&gt;</button>, dan <button type="button" class="cmd-copy" data-copy="/abandonclaim">/abandonclaim</button></li>
             </ul>
           </div>
 
           <div class="guide-card">
             <div class="guide-card-head">
-              <h3>Sistem Kuburan Saat Mati</h3>
-              <span class="badge-pill warn">AxGraves &bull; 3 Menit</span>
+              <h3>Kuburan saat mati</h3>
+              <span class="meta-note accent">AxGraves &middot; 180 detik</span>
             </div>
             <ul class="guide-list">
-              <li><strong>Item &amp; 100% XP Tersimpan:</strong> Saat mati di dimensi mana pun, barang &amp; XP masuk ke kuburan selama <strong>180 detik (3 menit)</strong>.</li>
-              <li><strong>Ambil Instan:</strong> Dekati atau klik kanan kuburan &rarr; seluruh item langsung masuk tas dan <strong>armor otomatis terpasang</strong> kembali.</li>
-              <li><strong>Cek Koordinat:</strong> Ketik <code class="cmd-copy" data-copy="/graves list">/graves list</code> untuk melihat lokasi kuburan aktif Anda.</li>
+              <li><strong>Barang dan 100% XP aman:</strong> saat mati di dimensi mana pun, seluruh barang dan XP tersimpan di kuburan selama <strong>180 detik (3 menit)</strong>.</li>
+              <li><strong>Pengambilan instan:</strong> dekati atau klik kanan kuburan agar semua barang masuk tas dan armor langsung terpasang kembali.</li>
+              <li><strong>Daftar kuburan:</strong> ketik <button type="button" class="cmd-copy" data-copy="/graves list">/graves list</button> untuk melihat koordinat kuburan aktif.</li>
             </ul>
             <div class="callout-bar">
-              <b>Catatan:</b> Kuburan bisa dibuka pemain lain bila menemukannya. Segera ambil sebelum waktu 3 menit habis!
+              Kuburan dapat dibuka pemain lain apabila ditemukan. Segera ambil kembali sebelum batas waktu 3 menit berakhir.
             </div>
           </div>
         </div>
       </div>
 
-      <!-- TAB 2: SANTAI & QOL -->
+      <!-- TAB 2: SANTAI DAN QOL -->
       <div class="tab-panel" id="tab-qol" role="tabpanel">
-        <div class="guide-grid">
+        <div class="guide-grid reversed">
           <div class="guide-card">
             <div class="guide-card-head">
-              <h3>GSit &mdash; Duduk, Rebahan &amp; Merangkak</h3>
-              <span class="badge-pill">Pose &amp; Santai</span>
+              <h3>Duduk, rebahan, dan merangkak</h3>
+              <span class="meta-note">GSit</span>
             </div>
             <ul class="guide-list">
-              <li><strong>Duduk cepat:</strong> Klik kanan tangga (<i>stairs</i>), slab bagian bawah, atau karpet dengan <strong>tangan kosong</strong>.</li>
-              <li><strong>Command pose:</strong> <code class="cmd-copy" data-copy="/sit">/sit</code>, <code class="cmd-copy" data-copy="/lay">/lay</code> (rebahan), <code class="cmd-copy" data-copy="/bellyflop">/bellyflop</code>, <code class="cmd-copy" data-copy="/spin">/spin</code>, <code class="cmd-copy" data-copy="/crawl">/crawl</code>.</li>
-              <li><strong>Duduk di bahu teman:</strong> Klik kanan player lain dengan tangan kosong (maksimal tumpuk <strong>3 player</strong>). Tekan <kbd>Shift</kbd> untuk turun.</li>
-              <li><strong>Double-Sneak Crawl:</strong> Tekan <kbd>Shift</kbd> 2x cepat sambil menunduk atau jongkok di depan lubang 1 blok. Otomatis berdiri saat terkena damage.</li>
+              <li><strong>Duduk cepat:</strong> klik kanan tangga, slab bawah, atau karpet dengan tangan kosong.</li>
+              <li><strong>Command pose:</strong> <button type="button" class="cmd-copy" data-copy="/sit">/sit</button>, <button type="button" class="cmd-copy" data-copy="/lay">/lay</button>, <button type="button" class="cmd-copy" data-copy="/bellyflop">/bellyflop</button>, <button type="button" class="cmd-copy" data-copy="/spin">/spin</button>, dan <button type="button" class="cmd-copy" data-copy="/crawl">/crawl</button></li>
+              <li><strong>Duduk di bahu:</strong> klik kanan pemain lain dengan tangan kosong, maksimal tumpuk <strong>3 pemain</strong>. Tekan <kbd>Shift</kbd> untuk turun.</li>
+              <li><strong>Double-sneak crawl:</strong> tekan <kbd>Shift</kbd> dua kali cepat sambil menunduk atau jongkok di depan celah 1 blok.</li>
             </ul>
           </div>
 
           <div class="guide-card">
             <div class="guide-card-head">
-              <h3>Tree Feller &mdash; Tebang Sekali Tebas</h3>
-              <span class="badge-pill warn">WAJIB Shift + Kapak</span>
+              <h3>Tebang pohon sekali tebas</h3>
+              <span class="meta-note accent">Shift + Kapak &middot; Tree Feller</span>
             </div>
             <ul class="guide-list">
-              <li><strong>Cara pakai:</strong> Tahan <kbd>Shift</kbd> (jongkok) lalu tebang batang bawah pohon alami menggunakan <strong>Kapak (Axe)</strong> apa saja.</li>
-              <li><strong>Aman untuk bangunan:</strong> Menebang tanpa <kbd>Shift</kbd> bekerja normal 1 blok agar rumah kayu Anda tidak ikut roboh.</li>
-              <li><strong>Fitur otomatis:</strong> Menanam ulang <strong>sapling</strong> dari daun pohon, melindungi kapak agar tidak hancur (<i>prevent-breakage</i>), batas <strong>150 log</strong>, cooldown 1 detik.</li>
-              <li><strong>Toggle pribadi:</strong> <code class="cmd-copy" data-copy="/treefeller toggle">/treefeller toggle</code></li>
+              <li><strong>Aktivasi wajib:</strong> tahan <kbd>Shift</kbd> lalu tebang pangkal pohon alami memakai <strong>Kapak (Axe)</strong> apa saja.</li>
+              <li><strong>Bangunan kayu aman:</strong> menebang tanpa menahan <kbd>Shift</kbd> bekerja 1 blok seperti biasa.</li>
+              <li><strong>Proteksi dan tanam ulang:</strong> menanam kembali sapling dari daun pohon, mencegah kapak pecah (prevent-breakage), maksimal <strong>150 log</strong>, cooldown 1 detik.</li>
+              <li><strong>Toggle pribadi:</strong> <button type="button" class="cmd-copy" data-copy="/treefeller toggle">/treefeller toggle</button></li>
             </ul>
           </div>
 
           <div class="guide-card full">
             <div class="guide-card-head">
-              <h3>VeinMiner &mdash; Tambang Satu Urat Sekaligus</h3>
-              <span class="badge-pill warn">WAJIB Shift + Alat Sesuai</span>
+              <h3>Tambang satu urat sekaligus</h3>
+              <span class="meta-note accent">Shift + Alat Sesuai &middot; VeinMiner</span>
             </div>
-            <p style="color: var(--text-soft); font-size: 0.91rem;">
-              Tahan <kbd>Shift</kbd> saat menambang untuk menghancurkan satu urat blok sekaligus (maksimal <strong>48 blok</strong>). Item &amp; XP otomatis terkumpul di posisi Anda, dan <strong>RepairFriendly</strong> menghentikan tambang sebelum alat pecah. Toggle: <code class="cmd-copy" data-copy="/veinminer toggle">/veinminer toggle</code>
+            <p style="font-size: 14px; color: var(--text-secondary);">
+              Tahan <kbd>Shift</kbd> saat menambang untuk menghancurkan satu urat blok hingga maksimal <strong>48 blok</strong>. Item dan XP terkumpul di posisi Anda, dan <strong>RepairFriendly</strong> menghentikan tambang tepat sebelum alat hancur. Toggle: <button type="button" class="cmd-copy" data-copy="/veinminer toggle">/veinminer toggle</button>
             </p>
             <div class="sub-grid-4">
               <div class="sub-box">
-                <h4>Pickaxe (Semua Tier)</h4>
-                <p>Coal, Copper, Iron, Gold, Redstone, Lapis, Diamond, Emerald, Quartz, Ancient Debris, Amethyst Cluster, Raw Ore Block.</p>
+                <h4>Pickaxe</h4>
+                <p>Semua ore, Ancient Debris, Amethyst Cluster, dan Raw Ore Block.</p>
               </div>
               <div class="sub-box">
-                <h4>Shovel (Semua Tier)</h4>
-                <p>Sand, Red Sand, Gravel, Clay, Mud, Muddy Mangrove Roots, Snow, Powder Snow, Soul Sand, Soul Soil.</p>
+                <h4>Shovel</h4>
+                <p>Sand, Red Sand, Gravel, Clay, Mud, Muddy Mangrove Roots, Snow, Soul Sand, Soul Soil.</p>
               </div>
               <div class="sub-box">
-                <h4>Hoe (Semua Tier)</h4>
-                <p>Tanaman panen matang (Wheat, Carrot, Potato, Beetroot), Moss Block/Carpet, Sculk &amp; Sculk Vein, Mushroom.</p>
+                <h4>Hoe</h4>
+                <p>Tanaman panen matang (Wheat, Carrot, Potato, Beetroot), Moss, Sculk, Mushroom.</p>
               </div>
               <div class="sub-box">
                 <h4>Shears</h4>
-                <p>Leaves, Wool, Wool Slabs &amp; Stairs, Vines, Cave/Twisting/Weeping Vines, Flowers, Cobweb, Tall Grass.</p>
+                <p>Leaves, Wool, Wool Slabs dan Stairs, Vines, Flowers, Cobweb, Tall Grass.</p>
               </div>
             </div>
           </div>
 
           <div class="guide-card full">
             <div class="guide-card-head">
-              <h3>Armored Elytra &mdash; Gabungkan Chestplate + Elytra</h3>
-              <span class="badge-pill ok">Tanpa GUI Anvil!</span>
+              <h3>Gabungkan Chestplate dan Elytra</h3>
+              <span class="meta-note">ElytraArmored &middot; Tanpa GUI Anvil</span>
             </div>
-            <div class="sub-grid-2" style="margin-top: 4px;">
+            <div class="sub-grid-2" style="margin-top: 0;">
               <div class="sub-box">
-                <h4>Cara Menggabungkan</h4>
-                <p>Berdiri di dekat blok <strong>Anvil</strong>, lalu <strong>lempar (<kbd>Q</kbd>) Chestplate dan Elytra Anda tepat ke atas blok Anvil</strong>. Keduanya otomatis menyatu dengan dentingan logam &amp; percikan api!</p>
+                <h4>Cara menggabungkan</h4>
+                <p>Berdiri di dekat blok <strong>Anvil</strong>, lalu buang atau lempar (<kbd>Q</kbd>) Chestplate dan Elytra Anda tepat ke atas blok Anvil agar keduanya langsung menyatu.</p>
               </div>
               <div class="sub-box">
-                <h4>Cara Memisahkan &amp; Keunggulan</h4>
-                <p>Untuk memisahkannya kembali, <strong>lempar (<kbd>Q</kbd>) Chestplate tersebut ke atas Grindstone</strong>. Armor trim, defense, toughness, &amp; enchantments tetap utuh dengan label <i>Elytra Installed</i>.</p>
+                <h4>Cara memisahkan kembali</h4>
+                <p>Lempar (<kbd>Q</kbd>) Chestplate gabungan ke atas blok <strong>Grindstone</strong> untuk memisahkannya lagi tanpa kehilangan durability Elytra. Armor trim dan enchantment tetap utuh.</p>
               </div>
             </div>
           </div>
         </div>
       </div>
 
-      <!-- TAB 3: DUNIA BARU & RPG -->
+      <!-- TAB 3: DUNIA BARU DAN RPG -->
       <div class="tab-panel" id="tab-rpg" role="tabpanel">
         <div class="guide-grid">
           <div class="guide-card full">
             <div class="guide-card-head">
-              <h3>4 Datapack Dunia Baru (Tanpa Install Mod!)</h3>
-              <span class="badge-pill ok">Terralith &bull; Incendium &bull; Nullscape &bull; Structory</span>
+              <h3>Empat datapack generasi dunia</h3>
+              <span class="meta-note">Aktif otomatis &middot; Tanpa mod</span>
             </div>
-            <div class="sub-grid-4" style="margin-top: 4px;">
+            <div class="sub-grid-4" style="margin-top: 0;">
               <div class="sub-box">
-                <h4>Terralith (Overworld)</h4>
-                <p>95+ bioma baru: pegunungan salju ekstrem, ngarai, hutan vulkanik, pulau tropis, serta gua megah.</p>
+                <h4>Terralith</h4>
+                <p>Overworld dengan 95+ bioma baru: pegunungan salju tinggi, ngarai, hutan vulkanik, dan variasi gua.</p>
               </div>
               <div class="sub-box">
-                <h4>Incendium (Nether)</h4>
-                <p>8+ bioma Nether baru dengan kastil piglin raksasa, tantangan medan baru, dan loot endgame.</p>
+                <h4>Incendium</h4>
+                <p>Nether dengan 8+ bioma baru, benteng piglin raksasa, medan menantang, dan loot bernilai tinggi.</p>
               </div>
               <div class="sub-box">
-                <h4>Nullscape (The End)</h4>
-                <p>The End lebih tinggi, dramatis, dan luas dengan pulau melayang bertingkat dan lembah kristal.</p>
+                <h4>Nullscape</h4>
+                <p>The End yang lebih tinggi dan dramatis dengan pulau melayang bertingkat dan lembah kristal.</p>
               </div>
               <div class="sub-box">
-                <h4>Structory (Struktur)</h4>
-                <p>Ratusan reruntuhan, menara pengawas, rumah pelancong, dan kuburan kuno tersebar di seluruh dunia.</p>
+                <h4>Structory</h4>
+                <p>Ratusan struktur eksplorasi baru seperti reruntuhan, menara pengawas, rumah pelancong, dan kuil.</p>
               </div>
             </div>
           </div>
 
           <div class="guide-card">
             <div class="guide-card-head">
-              <h3>AuraSkills &mdash; Leveling Skill &amp; Stats</h3>
-              <span class="badge-pill">11 Skill &bull; 9 Stats</span>
+              <h3>Leveling skill dan stats</h3>
+              <span class="meta-note">AuraSkills &middot; 11 skill</span>
             </div>
             <ul class="guide-list">
-              <li>Naikkan level otomatis lewat Mining, Foraging (termasuk TreeFeller!), Farming, Fishing, Fighting, Archery, Defense, Agility, Alchemy, dan Enchanting.</li>
-              <li>Setiap naik level meningkatkan <strong>Stats permanen</strong> (Health, Strength, Toughness, Luck, Mana) dan membuka ability unik.</li>
-              <li><strong>Menu &amp; info:</strong> <code class="cmd-copy" data-copy="/skills">/skills</code> &bull; <code class="cmd-copy" data-copy="/stats">/stats</code> &bull; <code class="cmd-copy" data-copy="/mana">/mana</code></li>
-              <li><strong>Peringkat &amp; toggle:</strong> <code class="cmd-copy" data-copy="/skilltop">/skilltop</code> &bull; <code class="cmd-copy" data-copy="/skillrank">/skillrank</code> &bull; <code class="cmd-copy" data-copy="/abtoggle">/abtoggle</code></li>
+              <li>Naikkan level dari aktivitas Mining, Foraging (termasuk Tree Feller), Farming, Fishing, Fighting, Archery, Defense, Agility, Alchemy, dan Enchanting.</li>
+              <li>Setiap kenaikan level menambah <strong>9 stats</strong> permanen termasuk Health, Strength, Toughness, Luck, dan Mana.</li>
+              <li><strong>Menu dan stats:</strong> <button type="button" class="cmd-copy" data-copy="/skills">/skills</button>, <button type="button" class="cmd-copy" data-copy="/stats">/stats</button>, dan <button type="button" class="cmd-copy" data-copy="/mana">/mana</button></li>
+              <li><strong>Peringkat dan toggle:</strong> <button type="button" class="cmd-copy" data-copy="/skilltop">/skilltop</button>, <button type="button" class="cmd-copy" data-copy="/skillrank">/skillrank</button>, dan <button type="button" class="cmd-copy" data-copy="/abtoggle">/abtoggle</button></li>
             </ul>
           </div>
 
           <div class="guide-card">
             <div class="guide-card-head">
-              <h3>EvenMoreFish &mdash; Mancing &amp; Kompetisi</h3>
-              <span class="badge-pill">86 Ikan &bull; 30 Jadwal</span>
+              <h3>Mancing ikan langka dan lomba</h3>
+              <span class="meta-note">EvenMoreFish &middot; 86 ikan</span>
             </div>
             <ul class="guide-list">
-              <li>Tangkap <strong>86 ikan custom</strong> dalam <strong>7 tingkat kelangkaan</strong>, gunakan 6 jenis Bait &amp; custom rod, dan ikuti 30 kompetisi terjadwal.</li>
-              <li><strong>Menu utama &amp; jual ikan:</strong> <code class="cmd-copy" data-copy="/emf gui">/emf gui</code> &bull; <code class="cmd-copy" data-copy="/emf shop">/emf shop</code> &bull; <code class="cmd-copy" data-copy="/emf sellall">/emf sellall</code></li>
-              <li><strong>Jadwal &amp; klasemen lomba:</strong> <code class="cmd-copy" data-copy="/emf next">/emf next</code> &bull; <code class="cmd-copy" data-copy="/emf top">/emf top</code> &bull; <code class="cmd-copy" data-copy="/emf toggle">/emf toggle</code></li>
+              <li>Tangkap <strong>86 jenis ikan custom</strong> dalam <strong>7 tingkat kelangkaan</strong>, gunakan 6 jenis Bait, custom rod, serta ikuti 30 jadwal kompetisi mancing.</li>
+              <li><strong>Menu dan jual ikan:</strong> <button type="button" class="cmd-copy" data-copy="/emf gui">/emf gui</button>, <button type="button" class="cmd-copy" data-copy="/emf shop">/emf shop</button>, dan <button type="button" class="cmd-copy" data-copy="/emf sellall">/emf sellall</button></li>
+              <li><strong>Jadwal dan klasemen:</strong> <button type="button" class="cmd-copy" data-copy="/emf next">/emf next</button>, <button type="button" class="cmd-copy" data-copy="/emf top">/emf top</button>, dan <button type="button" class="cmd-copy" data-copy="/emf toggle">/emf toggle</button></li>
             </ul>
           </div>
 
           <div class="guide-card full">
             <div class="guide-card-head">
-              <h3>BreweryX &mdash; Cara Masak &amp; Fermentasi Minuman</h3>
-              <span class="badge-pill">Cauldron &rarr; Brewing Stand &rarr; Barrel</span>
+              <h3>Masak dan fermentasi minuman</h3>
+              <span class="meta-note">BreweryX</span>
             </div>
-            <div class="sub-grid-2" style="margin-top: 4px;">
+            <div class="sub-grid-2" style="margin-top: 0;">
               <div class="sub-box">
-                <h4>3 Tahap Meracik</h4>
-                <p>
-                  1. Nyalakan api/campfire di bawah <strong>Cauldron berisi air</strong> &rarr; klik kanan bahan (gandum, apel, berries, kentang) &rarr; cek waktu pakai <strong>Clock</strong> &rarr; ambil dengan <strong>Glass Bottle</strong>.<br/>
-                  2. Minuman keras (<i>Whiskey, Rum, Vodka, Gin</i>) didistilasi di <strong>Brewing Stand + Glowstone Dust</strong>.<br/>
-                  3. Simpan di <strong>Barrel kayu</strong> selama beberapa hari Minecraft agar kualitas bintang meningkat!
-                </p>
+                <h4>Tiga tahap meracik</h4>
+                <p>1. Nyalakan api di bawah <strong>Cauldron berair</strong>, masukkan bahan resep, cek waktu dengan <strong>Clock</strong>, lalu ambil memakai <strong>Glass Bottle</strong>.<br/>2. Minuman keras (Whiskey, Rum, Vodka, Gin) didistilasi di <strong>Brewing Stand + Glowstone Dust</strong>.<br/>3. Simpan di <strong>Barrel kayu</strong> selama beberapa hari Minecraft agar kualitasnya meningkat.</p>
               </div>
               <div class="sub-box">
                 <h4>Command BreweryX</h4>
-                <p>
-                  <code class="cmd-copy" data-copy="/brew info">/brew info</code> &mdash; cek tingkat mabuk &amp; kualitas minuman.<br/><br/>
-                  <code class="cmd-copy" data-copy="/brew seal">/brew seal</code> &mdash; segel botol minuman.<br/><br/>
-                  <code class="cmd-copy" data-copy="/brew puke">/brew puke</code> &mdash; kurangi efek mabuk berlebih.
-                </p>
+                <p style="margin-bottom: 8px;"><button type="button" class="cmd-copy" data-copy="/brew info">/brew info</button> melihat tingkat mabuk dan kualitas</p>
+                <p style="margin-bottom: 8px;"><button type="button" class="cmd-copy" data-copy="/brew seal">/brew seal</button> membuka penyegel botol minuman</p>
+                <p><button type="button" class="cmd-copy" data-copy="/brew puke">/brew puke</button> mengurangi efek mabuk berlebih</p>
               </div>
             </div>
           </div>
@@ -412,48 +408,48 @@
         <div class="guide-grid">
           <div class="guide-card">
             <div class="guide-card-head">
-              <h3>Vane Enchantments (Ancient Tome)</h3>
-              <span class="badge-pill">v1.23.0</span>
+              <h3>Vane Enchantments</h3>
+              <span class="meta-note">v1.23.0 &middot; Ancient Tome</span>
             </div>
             <ul class="guide-list">
-              <li>Temukan <strong>Ancient Tome</strong> lewat eksplorasi dungeon/loot atau trading, lalu terapkan di Anvil.</li>
-              <li><strong>Enchantment populer:</strong> <strong>Soulbound</strong> (item ikut respawn saat mati), <strong>Wings / Angel / TakeOff</strong> (upgrade Elytra), <strong>Grappling Hook</strong>, <strong>Lightning</strong>, <strong>Leafchopper</strong>, <strong>Rake &amp; Seeding</strong> (bertani cepat), serta <strong>Unbreakable</strong>.</li>
+              <li>Dapatkan <strong>Ancient Tome</strong> dari dungeon loot atau trading, lalu terapkan ke peralatan di Anvil.</li>
+              <li><strong>Pilihan enchantment:</strong> <strong>Soulbound</strong> (barang ikut respawn saat mati), <strong>Wings, Angel, TakeOff</strong> (peningkatan Elytra), <strong>Grappling Hook</strong>, <strong>Lightning</strong>, <strong>Leafchopper</strong>, <strong>Rake dan Seeding</strong> (bertani cepat), dan <strong>Unbreakable</strong>.</li>
             </ul>
           </div>
 
           <div class="guide-card">
             <div class="guide-card-head">
-              <h3>Vane Trifles &amp; Vane Bedtime</h3>
-              <span class="badge-pill ok">QoL &amp; 50% Tidur</span>
+              <h3>Vane Trifles dan Bedtime</h3>
+              <span class="meta-note">Item unik &middot; 50% tidur</span>
             </div>
             <ul class="guide-list">
-              <li><strong>Item unik Trifles:</strong> <strong>Empty XP Bottle</strong> (simpan XP ke botol), <strong>Scroll</strong> teleport, <strong>Sickles</strong> (panen area), <strong>Trowel</strong> (acak blok build), <strong>Slime Bucket</strong> (deteksi slime chunk), <strong>North Compass</strong>, dan <strong>Invisible Item Frame</strong>.</li>
-              <li><strong>Fitur otomatis:</strong> <strong>Double Door</strong> terbuka bersamaan &amp; <strong>Chest Sorting</strong> rapi.</li>
-              <li><strong>Vane Bedtime:</strong> Cukup <strong>50% player</strong> di Overworld yang tidur untuk mempercepat malam ke pagi secara mulus.</li>
+              <li><strong>Item baru Trifles:</strong> Empty XP Bottle, Scroll teleportasi, Sickles, Trowel, Slime Bucket, North Compass, dan Invisible Item Frame.</li>
+              <li><strong>Otomatisasi survival:</strong> Double Door terbuka bersamaan dan pengurutan isi Chest.</li>
+              <li><strong>Vane Bedtime:</strong> cukup <strong>50% pemain</strong> di Overworld yang tidur untuk mempercepat malam ke pagi.</li>
             </ul>
           </div>
 
           <div class="guide-card full">
             <div class="guide-card-head">
-              <h3>Vane Portals &mdash; Cara Membuat Portal Teleportasi Survival</h3>
-              <span class="badge-pill">Tanpa Command Admin</span>
+              <h3>Vane Portals &mdash; Membangun portal teleportasi</h3>
+              <span class="meta-note">Maksimal 24&times;24 &middot; Radius console 12 blok</span>
             </div>
-            <div class="sub-grid-4" style="margin-top: 4px;">
+            <div class="sub-grid-4" style="margin-top: 0;">
               <div class="sub-box">
-                <h4>1. Bangun Bingkai</h4>
-                <p>Buat bingkai portal (maks. 24&times;24) dari <strong>Obsidian</strong>, <strong>Crying Obsidian</strong>, <strong>Gold Block</strong>, <strong>Gilded Blackstone</strong>, atau <strong>Emerald Block</strong>.</p>
+                <h4>1. Bangun bingkai</h4>
+                <p>Gunakan Obsidian, Crying Obsidian, Gold Block, Gilded Blackstone, atau Emerald Block.</p>
               </div>
               <div class="sub-box">
-                <h4>2. Pasang Origin</h4>
-                <p>Sertakan tepat <strong>1 Netherite Block</strong> di bagian bingkai sebagai titik <i>Origin</i> portal tersebut.</p>
+                <h4>2. Pasang origin</h4>
+                <p>Letakkan tepat <strong>1 Netherite Block</strong> di bagian bingkai sebagai titik Origin portal.</p>
               </div>
               <div class="sub-box">
-                <h4>3. Pasang Console</h4>
-                <p>Letakkan <strong>1 Enchanting Table</strong> dalam radius maksimal <strong>12 blok</strong> dari portal sebagai <i>Console</i> kendali.</p>
+                <h4>3. Pasang console</h4>
+                <p>Taruh <strong>1 Enchanting Table</strong> dalam radius maksimal 12 blok sebagai Console kendali.</p>
               </div>
               <div class="sub-box">
-                <h4>4. Tautkan &amp; Pakai</h4>
-                <p>Klik kanan Enchanting Table Console untuk menamai portal, memilih portal tujuan, dan mengaktifkan teleportasi!</p>
+                <h4>4. Tautkan tujuan</h4>
+                <p>Klik kanan Enchanting Table untuk menamai portal, memilih tujuan, dan mengaktifkan teleportasi.</p>
               </div>
             </div>
           </div>
@@ -462,29 +458,29 @@
 
       <!-- TAB 5: BEDROCK CROSSPLAY -->
       <div class="tab-panel" id="tab-bedrock" role="tabpanel">
-        <div class="guide-grid">
+        <div class="guide-grid reversed">
           <div class="guide-card">
             <div class="guide-card-head">
-              <h3>Cara Join dari Bedrock (HP / Console / Windows)</h3>
-              <span class="badge-pill ok">GeyserMC + Floodgate</span>
+              <h3>Koneksi dari Bedrock Edition</h3>
+              <span class="meta-note">GeyserMC &middot; Floodgate</span>
             </div>
             <ul class="guide-list">
-              <li><strong>Server Address:</strong> <code class="cmd-copy" data-copy="java-3.mcserver.my.id">java-3.mcserver.my.id</code></li>
-              <li><strong>Port:</strong> <code class="cmd-copy" data-copy="55049">55049</code> (sama dengan port Java!).</li>
-              <li><strong>Prefix Username:</strong> Akun Bedrock otomatis diberi titik di depan nama (contoh: <code>.NamaKamu</code>). Saat teman Java ingin <span class="cmd">/tpa</span> atau <span class="cmd">/trust</span>, sertakan titiknya!</li>
-              <li><strong>Login AuthMe:</strong> Tetap jalankan <code class="cmd-copy" data-copy="/register ">/register &lt;sandi&gt; &lt;sandi&gt;</code> saat pertama masuk (batas waktu 60 detik).</li>
+              <li><strong>Server Address:</strong> <button type="button" class="cmd-copy" data-copy="java-3.mcserver.my.id">java-3.mcserver.my.id</button></li>
+              <li><strong>Port:</strong> <button type="button" class="cmd-copy" data-copy="55049">55049</button> (sama dengan port Java).</li>
+              <li><strong>Awalan username:</strong> pemain Bedrock otomatis memiliki titik di depan nama, misalnya <code>.NamaKamu</code>. Sertakan titik tersebut saat menggunakan <code>/tpa</code> atau <code>/trust</code>.</li>
+              <li><strong>Login AuthMe:</strong> tetap jalankan <button type="button" class="cmd-copy" data-copy="/register ">/register &lt;sandi&gt; &lt;sandi&gt;</button> pada login pertama dalam 60 detik.</li>
             </ul>
           </div>
 
           <div class="guide-card">
             <div class="guide-card-head">
-              <h3>Tips Kontrol Khusus Pemain Bedrock</h3>
-              <span class="badge-pill">Gameplay Notes</span>
+              <h3>Penyesuaian kontrol Bedrock</h3>
+              <span class="meta-note">Gameplay</span>
             </div>
             <ul class="guide-list">
-              <li><strong>Tree Feller &amp; VeinMiner:</strong> Tetap aktifkan mode <strong>Sneak / Jongkok</strong> sebelum memotong pohon atau menambang ore.</li>
-              <li><strong>Armored Elytra:</strong> Drop/buang item Chestplate dan Elytra tepat di atas blok Anvil agar menyatu (bukan di dalam menu Anvil).</li>
-              <li><strong>Resource Pack:</strong> Klik <strong>Download &amp; Join</strong> saat masuk agar server pack otomatis dimuat.</li>
+              <li><strong>Tree Feller dan VeinMiner:</strong> pastikan tombol <strong>Sneak / Jongkok</strong> aktif sebelum menebang pohon atau menambang ore.</li>
+              <li><strong>Armored Elytra:</strong> jatuhkan item Chestplate dan Elytra tepat di atas blok Anvil agar keduanya bergabung otomatis.</li>
+              <li><strong>Resource pack:</strong> pilih <strong>Download dan Join</strong> saat prompt muncul supaya aset Vane ikut dimuat.</li>
             </ul>
           </div>
         </div>
@@ -495,25 +491,25 @@
   <!-- ==================== ACT 4: COMMAND CHEAT SHEET ==================== -->
   <section class="section" id="commands" data-observe="commands">
     <div class="container">
-      <div class="section-head-center">
-        <span class="eyebrow">Klik Command Mana Saja Untuk Menyalin</span>
-        <h2 class="section-title">Cheat Sheet Command</h2>
-        <p class="section-sub">Cari cepat atau filter berdasarkan kategori fitur server.</p>
+      <div class="section-head">
+        <span class="section-meta">Klik command untuk menyalin</span>
+        <h2 class="section-title">Daftar command</h2>
+        <p class="section-sub">Gunakan pencarian atau filter kategori di bawah untuk menemukan perintah dengan cepat.</p>
       </div>
 
       <div class="cmd-toolbar">
         <div class="search-box">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
-          <input type="search" id="cmdSearch" placeholder="Cari command atau fitur (misal: sethome, trust, veinminer, emf)..." aria-label="Cari command" />
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+          <input type="search" id="cmdSearch" placeholder="Cari command" aria-label="Cari command" />
         </div>
 
         <div class="filter-pills" role="group" aria-label="Filter kategori command">
           <button type="button" class="filter-btn active" data-filter="all">Semua</button>
-          <button type="button" class="filter-btn" data-filter="akun">Akun &amp; Navigasi</button>
+          <button type="button" class="filter-btn" data-filter="akun">Akun dan navigasi</button>
           <button type="button" class="filter-btn" data-filter="proteksi">Proteksi</button>
-          <button type="button" class="filter-btn" data-filter="qol">QoL &amp; Elytra</button>
-          <button type="button" class="filter-btn" data-filter="rpg">RPG &amp; Mancing</button>
-          <button type="button" class="filter-btn" data-filter="vane">BreweryX &amp; Vane</button>
+          <button type="button" class="filter-btn" data-filter="qol">QoL dan Elytra</button>
+          <button type="button" class="filter-btn" data-filter="rpg">RPG dan mancing</button>
+          <button type="button" class="filter-btn" data-filter="vane">BreweryX dan Vane</button>
         </div>
       </div>
 
@@ -521,71 +517,70 @@
         <table class="cmd-table" id="cmdTable">
           <thead>
             <tr>
-              <th>Command / Aksi (Klik untuk Salin)</th>
+              <th>Command atau aksi</th>
               <th>Fungsi</th>
-              <th>Fitur / Plugin</th>
+              <th>Fitur</th>
             </tr>
           </thead>
           <tbody>
-            <tr data-cat="akun"><td><code class="cmd-copy" data-copy="/register ">/register &lt;sandi&gt; &lt;sandi&gt;</code></td><td>Daftar akun baru saat pertama kali join (batas 60 detik)</td><td>AuthMe</td></tr>
-            <tr data-cat="akun"><td><code class="cmd-copy" data-copy="/login ">/login &lt;sandi&gt;</code></td><td>Masuk ke akun saat join ulang server</td><td>AuthMe</td></tr>
-            <tr data-cat="akun"><td><code class="cmd-copy" data-copy="/skin ">/skin &lt;nama&gt;</code> <code class="cmd-copy" data-copy="/skin clear">/skin clear</code></td><td>Ganti skin gratis dari nama akun premium atau reset</td><td>SkinsRestorer</td></tr>
-            <tr data-cat="akun"><td><code class="cmd-copy" data-copy="/sethome home">/sethome &lt;nama&gt;</code> <code class="cmd-copy" data-copy="/home home">/home &lt;nama&gt;</code></td><td>Simpan &amp; teleport ke lokasi rumah (maksimal 3 home)</td><td>EssentialsX</td></tr>
-            <tr data-cat="akun"><td><code class="cmd-copy" data-copy="/tpa ">/tpa &lt;nama&gt;</code> <code class="cmd-copy" data-copy="/tpaccept">/tpaccept</code></td><td>Minta teleport ke teman dan terima permintaan TPA</td><td>EssentialsX</td></tr>
-            <tr data-cat="akun"><td><code class="cmd-copy" data-copy="/spawn">/spawn</code> <code class="cmd-copy" data-copy="/msg ">/msg &lt;nama&gt; &lt;pesan&gt;</code></td><td>Kembali ke spawn utama &amp; kirim pesan pribadi (<code>/r</code> balas)</td><td>EssentialsX</td></tr>
+            <tr data-cat="akun"><td><button type="button" class="cmd-copy" data-copy="/register ">/register &lt;sandi&gt; &lt;sandi&gt;</button></td><td>Daftar akun baru saat pertama kali masuk dalam 60 detik</td><td>AuthMe</td></tr>
+            <tr data-cat="akun"><td><button type="button" class="cmd-copy" data-copy="/login ">/login &lt;sandi&gt;</button></td><td>Masuk ke akun saat bergabung kembali ke server</td><td>AuthMe</td></tr>
+            <tr data-cat="akun"><td><button type="button" class="cmd-copy" data-copy="/skin ">/skin &lt;nama&gt;</button> <button type="button" class="cmd-copy" data-copy="/skin clear">/skin clear</button></td><td>Ganti skin dari akun premium atau kembalikan ke awal</td><td>SkinsRestorer</td></tr>
+            <tr data-cat="akun"><td><button type="button" class="cmd-copy" data-copy="/sethome home">/sethome &lt;nama&gt;</button> <button type="button" class="cmd-copy" data-copy="/home home">/home &lt;nama&gt;</button></td><td>Simpan dan teleport ke rumah (maksimal 3 home)</td><td>EssentialsX</td></tr>
+            <tr data-cat="akun"><td><button type="button" class="cmd-copy" data-copy="/tpa ">/tpa &lt;nama&gt;</button> <button type="button" class="cmd-copy" data-copy="/tpaccept">/tpaccept</button></td><td>Minta teleport ke teman dan terima permintaan TPA</td><td>EssentialsX</td></tr>
+            <tr data-cat="akun"><td><button type="button" class="cmd-copy" data-copy="/spawn">/spawn</button> <button type="button" class="cmd-copy" data-copy="/msg ">/msg &lt;nama&gt; &lt;pesan&gt;</button></td><td>Kembali ke spawn utama atau kirim pesan pribadi</td><td>EssentialsX</td></tr>
 
-            <tr data-cat="proteksi"><td><strong>Taruh Chest</strong> / <strong>Golden Shovel</strong></td><td>Auto-claim 9&times;9 pertama / claim manual klik 2 sudut</td><td>GriefPrevention</td></tr>
-            <tr data-cat="proteksi"><td><code class="cmd-copy" data-copy="/trust ">/trust &lt;nama&gt;</code> <code class="cmd-copy" data-copy="/untrust ">/untrust &lt;nama&gt;</code></td><td>Beri akses teman di claim atau cabut izin teman</td><td>GriefPrevention</td></tr>
-            <tr data-cat="proteksi"><td><code class="cmd-copy" data-copy="/abandonclaim">/abandonclaim</code></td><td>Hapus claim tanah yang sedang Anda injak (blok kembali)</td><td>GriefPrevention</td></tr>
-            <tr data-cat="proteksi"><td><code class="cmd-copy" data-copy="/graves list">/graves list</code></td><td>Cek koordinat kuburan saat mati (bertahan 3 menit, 100% XP)</td><td>AxGraves</td></tr>
+            <tr data-cat="proteksi"><td><strong>Taruh Chest</strong> / <strong>Golden Shovel</strong></td><td>Auto-claim 9&times;9 pertama atau claim manual klik 2 sudut</td><td>GriefPrevention</td></tr>
+            <tr data-cat="proteksi"><td><button type="button" class="cmd-copy" data-copy="/trust ">/trust &lt;nama&gt;</button> <button type="button" class="cmd-copy" data-copy="/untrust ">/untrust &lt;nama&gt;</button></td><td>Beri akses teman di wilayah claim atau cabut izinnya</td><td>GriefPrevention</td></tr>
+            <tr data-cat="proteksi"><td><button type="button" class="cmd-copy" data-copy="/abandonclaim">/abandonclaim</button></td><td>Hapus wilayah claim yang sedang Anda injak</td><td>GriefPrevention</td></tr>
+            <tr data-cat="proteksi"><td><button type="button" class="cmd-copy" data-copy="/graves list">/graves list</button></td><td>Lihat koordinat kuburan aktif (bertahan 3 menit, 100% XP)</td><td>AxGraves</td></tr>
 
-            <tr data-cat="qol"><td><code class="cmd-copy" data-copy="/sit">/sit</code> <code class="cmd-copy" data-copy="/lay">/lay</code> <code class="cmd-copy" data-copy="/crawl">/crawl</code></td><td>Duduk di tangga/karpet, rebahan, atau merangkak (2x Shift)</td><td>GSit</td></tr>
-            <tr data-cat="qol"><td><kbd>Shift</kbd> + <strong>Kapak</strong> &bull; <code class="cmd-copy" data-copy="/treefeller toggle">/treefeller toggle</code></td><td>Tebang seluruh pohon alami + auto-replant sapling</td><td>Tree Feller</td></tr>
-            <tr data-cat="qol"><td><kbd>Shift</kbd> + <strong>Pickaxe</strong> &bull; <code class="cmd-copy" data-copy="/veinminer toggle">/veinminer toggle</code></td><td>Tambang 1 urat ore sekaligus (maks. 48 blok, RepairFriendly)</td><td>VeinMiner</td></tr>
-            <tr data-cat="qol"><td><strong>Lempar (<kbd>Q</kbd>) ke Anvil / Grindstone</strong></td><td>Gabung Chestplate + Elytra di atas Anvil / pisah di Grindstone</td><td>ElytraArmored</td></tr>
+            <tr data-cat="qol"><td><button type="button" class="cmd-copy" data-copy="/sit">/sit</button> <button type="button" class="cmd-copy" data-copy="/lay">/lay</button> <button type="button" class="cmd-copy" data-copy="/crawl">/crawl</button></td><td>Duduk di tangga atau karpet, rebahan, atau merangkak</td><td>GSit</td></tr>
+            <tr data-cat="qol"><td><kbd>Shift</kbd> + <strong>Kapak</strong> &middot; <button type="button" class="cmd-copy" data-copy="/treefeller toggle">/treefeller toggle</button></td><td>Tebang seluruh pohon alami beserta tanam ulang sapling</td><td>Tree Feller</td></tr>
+            <tr data-cat="qol"><td><kbd>Shift</kbd> + <strong>Pickaxe</strong> &middot; <button type="button" class="cmd-copy" data-copy="/veinminer toggle">/veinminer toggle</button></td><td>Tambang 1 urat ore sekaligus hingga maksimal 48 blok</td><td>VeinMiner</td></tr>
+            <tr data-cat="qol"><td><strong>Lempar (<kbd>Q</kbd>) ke Anvil / Grindstone</strong></td><td>Gabung Chestplate dengan Elytra di Anvil atau pisah di Grindstone</td><td>ElytraArmored</td></tr>
 
-            <tr data-cat="rpg"><td><code class="cmd-copy" data-copy="/skills">/skills</code> <code class="cmd-copy" data-copy="/stats">/stats</code> <code class="cmd-copy" data-copy="/skilltop">/skilltop</code></td><td>Buka menu 11 skill RPG, 9 bonus stats, dan peringkat server</td><td>AuraSkills</td></tr>
-            <tr data-cat="rpg"><td><code class="cmd-copy" data-copy="/emf gui">/emf gui</code> <code class="cmd-copy" data-copy="/emf shop">/emf shop</code></td><td>Menu ikan langka (86 jenis) &amp; jual hasil pancingan</td><td>EvenMoreFish</td></tr>
-            <tr data-cat="rpg"><td><code class="cmd-copy" data-copy="/emf next">/emf next</code> <code class="cmd-copy" data-copy="/emf top">/emf top</code></td><td>Lihat jadwal kompetisi mancing berikutnya &amp; klasemen</td><td>EvenMoreFish</td></tr>
+            <tr data-cat="rpg"><td><button type="button" class="cmd-copy" data-copy="/skills">/skills</button> <button type="button" class="cmd-copy" data-copy="/stats">/stats</button> <button type="button" class="cmd-copy" data-copy="/skilltop">/skilltop</button></td><td>Menu 11 skill RPG, 9 bonus stats, dan peringkat server</td><td>AuraSkills</td></tr>
+            <tr data-cat="rpg"><td><button type="button" class="cmd-copy" data-copy="/emf gui">/emf gui</button> <button type="button" class="cmd-copy" data-copy="/emf shop">/emf shop</button></td><td>Menu ikan langka dan toko penjualan hasil tangkapan</td><td>EvenMoreFish</td></tr>
+            <tr data-cat="rpg"><td><button type="button" class="cmd-copy" data-copy="/emf next">/emf next</button> <button type="button" class="cmd-copy" data-copy="/emf top">/emf top</button></td><td>Jadwal lomba memancing berikutnya dan papan klasemen</td><td>EvenMoreFish</td></tr>
 
-            <tr data-cat="vane"><td><code class="cmd-copy" data-copy="/brew info">/brew info</code> <code class="cmd-copy" data-copy="/brew seal">/brew seal</code></td><td>Cek tingkat mabuk, segel botol, &amp; kelola racikan BreweryX</td><td>BreweryX</td></tr>
-            <tr data-cat="vane"><td><strong>Portal Vane</strong> (Netherite + Enchanting Table)</td><td>Bingkai portal + 1 Netherite Block Origin + Enchanting Table Console</td><td>Vane Portals</td></tr>
-            <tr data-cat="vane"><td><code class="cmd-copy" data-copy="/heads">/heads</code>* <code class="cmd-copy" data-copy="/finditem">/finditem</code>*</td><td>Akses kepala dekorasi &amp; cari item di chest (*jika diaktifkan admin)</td><td>Vane Trifles</td></tr>
+            <tr data-cat="vane"><td><button type="button" class="cmd-copy" data-copy="/brew info">/brew info</button> <button type="button" class="cmd-copy" data-copy="/brew seal">/brew seal</button></td><td>Periksa level mabuk dan segel racikan Cauldron atau Barrel</td><td>BreweryX</td></tr>
+            <tr data-cat="vane"><td><strong>Portal Vane</strong> (Netherite + Enchanting Table)</td><td>Bingkai portal, 1 Netherite Block Origin, dan Enchanting Table</td><td>Vane Portals</td></tr>
+            <tr data-cat="vane"><td><button type="button" class="cmd-copy" data-copy="/heads">/heads</button> <button type="button" class="cmd-copy" data-copy="/finditem">/finditem</button></td><td>Akses kepala dekorasi dan cari barang di chest (bila aktif)</td><td>Vane Trifles</td></tr>
           </tbody>
         </table>
-        <div class="cmd-empty" id="cmdEmpty">Tidak ada command yang cocok dengan pencarian Anda.</div>
+        <div class="cmd-empty" id="cmdEmpty">Tidak ada command yang cocok</div>
       </div>
     </div>
   </section>
 
-  <!-- ==================== ACT 5: FINALE & SIMPLE VOICE CHAT ==================== -->
+  <!-- ==================== ACT 5: FINALE & VOICE CHAT ==================== -->
   <section class="finale" id="voicechat" data-observe="voicechat">
     <div class="finale-bg" aria-hidden="true"></div>
     <div class="finale-vignette" aria-hidden="true"></div>
 
     <div class="container finale-inner">
       <div>
-        <span class="eyebrow">Proximity Voice &amp; Unduhan</span>
-        <h2 class="finale-title">Explore And<br />Play Together</h2>
+        <span class="section-meta">Proximity voice dan unduhan</span>
+        <h2 class="finale-title">Jelajah dan<br />main bersama</h2>
         <p class="finale-lead">
-          Server sudah dilengkapi <strong>Simple Voice Chat (v2.6.27)</strong> untuk pemain Java PC.
-          Pasang mod <strong>Simple Voice Chat</strong> versi <strong>Minecraft 26.3</strong> (Fabric / NeoForge / Quilt di Modrinth) agar siap ngobrol langsung saat fitur voice aktif penuh.
+          Pemain Java PC dapat memasang mod Simple Voice Chat untuk Minecraft 26.3 (Fabric, NeoForge, atau Quilt di Modrinth) agar siap berkomunikasi langsung saat port voice dibuka.
         </p>
 
         <div class="voice-card">
-          <div class="guide-card-head" style="margin-bottom: 8px; padding-bottom: 8px;">
-            <h3 style="font-family: 'Montserrat', sans-serif; font-size: 0.94rem;">Tombol Penting Simple Voice Chat</h3>
-            <span class="badge-pill warn">Standby Port UDP</span>
+          <div class="guide-card-head" style="margin-bottom: 8px; padding-bottom: 12px;">
+            <h3>Kontrol Simple Voice Chat</h3>
+            <span class="meta-note accent">Standby port UDP 24454</span>
           </div>
           <div class="voice-keys">
-            <div class="voice-key"><kbd>V</kbd><span>Menu Voice</span></div>
-            <div class="voice-key"><kbd>M</kbd><span>Mute Mic</span></div>
-            <div class="voice-key"><kbd>Caps Lock</kbd><span>Push-to-Talk</span></div>
+            <div class="voice-key"><kbd>V</kbd><span>Menu voice</span></div>
+            <div class="voice-key"><kbd>M</kbd><span>Mute mic</span></div>
+            <div class="voice-key"><kbd>Caps Lock</kbd><span>Push-to-talk</span></div>
             <div class="voice-key"><kbd>N</kbd><span>Deafen</span></div>
-            <div class="voice-key"><kbd>G</kbd><span>Grup Voice</span></div>
+            <div class="voice-key"><kbd>G</kbd><span>Grup voice</span></div>
           </div>
-          <p style="font-size: 0.82rem; color: var(--muted);">
-            Catatan jaringan: saat ini port tunggal <code>UDP 55049</code> diprioritaskan untuk Crossplay Bedrock (GeyserMC). Voice Chat standby di port <code>24454</code> sampai port UDP tambahan dari hosting aktif.
+          <p style="font-size: 13px; line-height: 20px; color: var(--text-secondary);">
+            Saat ini port tunggal UDP 55049 diprioritaskan untuk Crossplay Bedrock (GeyserMC). Voice chat berada dalam mode standby hingga port UDP tambahan dari hosting tersedia.
           </p>
         </div>
       </div>
@@ -594,29 +589,29 @@
         <div class="spotlight-stack">
           <a href="assets/Zacesnuay_SMP_Player_Guide.pdf" download class="spot-card">
             <div>
-              <span class="badge-pill ok">PDF Offline (7 Hal)</span>
-              <h4>Player Guide PDF</h4>
-              <p>Unduh buku panduan lengkap versi PDF untuk dibaca kapan saja di HP maupun PC.</p>
+              <span class="meta-note">Dokumen 7 halaman</span>
+              <h4>Panduan PDF offline</h4>
+              <p>Unduh buku panduan lengkap untuk disimpan dan dibaca kapan saja</p>
             </div>
-            <span class="strip-link">Download PDF &rarr;</span>
+            <span class="text-link">Unduh PDF &rarr;</span>
           </a>
 
           <a href="https://mirza.is-a.dev" target="_blank" rel="noopener noreferrer" class="spot-card">
             <div>
-              <span class="badge-pill">Website Admin</span>
+              <span class="meta-note">Informasi admin</span>
               <h4>mirza.is-a.dev</h4>
-              <p>Kunjungi website admin untuk informasi tambahan, update server, atau kontak bantuan.</p>
+              <p>Kunjungi situs resmi admin untuk pembaruan server dan kontak bantuan</p>
             </div>
-            <span class="strip-link">Kunjungi Web &rarr;</span>
+            <span class="text-link">Buka situs &rarr;</span>
           </a>
         </div>
 
-        <div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 12px;">
+        <div class="hero-actions" style="margin-top: 16px; margin-bottom: 0;">
           <button type="button" class="btn-primary copy-ip-trigger">
-            <span>Salin IP Server</span>
-            <span class="ip-mono">java-3.mcserver.my.id:55049</span>
+            <span>Salin IP server</span>
+            <span class="ip-text">java-3.mcserver.my.id:55049</span>
           </button>
-          <a href="#beranda" class="btn-ghost">Kembali ke Atas &uarr;</a>
+          <a href="#beranda" class="btn-secondary">Kembali ke atas</a>
         </div>
       </div>
     </div>
@@ -625,8 +620,8 @@
   <!-- ==================== FOOTER ==================== -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span><strong>ZACESNUAY SMP</strong> &bull; Paper 26.3 Survival RPG (Java &amp; Bedrock)</span>
-      <span>IP: <code>java-3.mcserver.my.id:55049</code> &bull; Website Admin: <a href="https://mirza.is-a.dev" target="_blank" rel="noopener noreferrer" style="color:#ffffff; text-decoration:underline;">mirza.is-a.dev</a></span>
+      <span>Zacesnuay SMP &middot; Paper 26.3 Survival RPG</span>
+      <span>IP: <code>java-3.mcserver.my.id:55049</code> &middot; Situs admin: <a href="https://mirza.is-a.dev" target="_blank" rel="noopener noreferrer">mirza.is-a.dev</a></span>
     </div>
   </footer>
 
