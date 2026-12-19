@@ -451,6 +451,14 @@ kbd {
   border-left: 1px solid rgba(11, 14, 19, 0.22);
 }
 
+.btn-secondary .ip-text {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12.5px;
+  color: var(--text-secondary);
+  padding-left: 8px;
+  border-left: 1px solid var(--hairline-strong);
+}
+
 .btn-secondary {
   height: 48px;
   padding: 0 20px;

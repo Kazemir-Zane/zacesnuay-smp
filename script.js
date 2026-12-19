@@ -32,7 +32,8 @@
 
   document.querySelectorAll('.copy-ip-trigger').forEach((btn) => {
     btn.addEventListener('click', () => {
-      copyText(SERVER_IP, `IP server disalin: ${SERVER_IP}`);
+      const targetIp = btn.getAttribute('data-copy') || SERVER_IP;
+      copyText(targetIp, `IP server disalin: ${targetIp}`);
     });
   });
 
