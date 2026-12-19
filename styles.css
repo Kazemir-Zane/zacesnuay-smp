@@ -472,6 +472,24 @@ kbd {
   background: #242c3a;
 }
 
+.btn-discord .ico {
+  color: #7289da;
+}
+
+.btn-discord:hover {
+  border-color: #5865f2;
+  background: rgba(88, 101, 242, 0.16);
+}
+
+.btn-whatsapp .ico {
+  color: #25d366;
+}
+
+.btn-whatsapp:hover {
+  border-color: #25d366;
+  background: rgba(37, 211, 102, 0.14);
+}
+
 .hero-pack-note {
   display: flex;
   align-items: flex-start;
